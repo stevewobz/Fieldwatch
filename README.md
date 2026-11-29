@@ -11,3 +11,5 @@ Fieldwatch (Off Grid Pete LLC, MIT License) をもとにした、日本語版の
 
 
 https://teleclaw-dispatch.silent-flower-a7c2.workers.dev/e83f4462de25/
+
+https://github.com/stevewobz/ikuch-Japanese-Language-Pack
